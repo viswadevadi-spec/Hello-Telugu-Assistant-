@@ -1,0 +1,8 @@
+{
+  "name": "Hello - Telugu Translator",
+  "description": "An intelligent multimodal AI assistant for English-Telugu translation via text, voice, and image.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
